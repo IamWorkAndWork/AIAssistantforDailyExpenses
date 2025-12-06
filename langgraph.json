@@ -1,0 +1,9 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "expense_manager": "./graph/main.py:graph"
+    },
+    "env": ".env"
+}
